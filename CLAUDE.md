@@ -7,6 +7,7 @@
 - Committed files that must not be uploaded are listed in `.deployignore` (incl. `old/*` and this file).
 - FTP credentials are in the gitignored `.env`; Claude is not allowed to read or edit it, the owner changes it.
 - CV PDFs are named `simone_shawn_cazzaniga_cv_<YYMM>[_1page].pdf` and linked only via `redirects/cv.html` /
-  `redirects/cv_1page.html`: a CV update = swap the PDF + edit the redirect. The 1-page one is generated in
-  /var/www/europass_condenser (private repo, `.venv/bin/python condense.py <json>`).
+  `redirects/cv_1page.html`: a CV update = swap the PDF + edit the redirect. Both are generated in
+  /var/www/cv (private repo) from one master JSON, `simone_shawn_cazzaniga_cv.json`:
+  `.venv/bin/python condense.py simone_shawn_cazzaniga_cv.json [--long]`. Europass is no longer used.
 - Machine-local notes: `CLAUDE.local.md` (gitignored).
