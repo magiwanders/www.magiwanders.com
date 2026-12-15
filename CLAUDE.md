@@ -10,4 +10,5 @@
   `redirects/cv_1page.html`: a CV update = swap the PDF + edit the redirect. Both are generated in
   /var/www/cv (private repo) from one master JSON, `simone_shawn_cazzaniga_cv.json`:
   `.venv/bin/python condense.py simone_shawn_cazzaniga_cv.json [--long]`. Europass is no longer used.
+- The menu's "Login" link (to https://one.magiwanders.com) is always the last link: add new links before it.
 - Machine-local notes: `CLAUDE.local.md` (gitignored).
